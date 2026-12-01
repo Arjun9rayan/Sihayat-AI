@@ -644,3 +644,100 @@ and deterministic budget calculations.
 Gemini handles language-generation tasks, FastAPI exposes the backend,
 React provides the user interface, and Python performs budget
 calculations.**
+
+
+
+
+## 🛠️ Software, Technologies & Tools Used
+
+The following technologies and software tools are used to develop and run **Sihayat-AI**.
+
+### 1. Programming Language & Development Environment
+
+| Technology | Purpose |
+|---|---|
+| Python 3.12 | Primary programming language for backend development and agent implementation |
+| Visual Studio Code | Code editor and development environment |
+| Windows | Development operating system |
+| uv | Python package management and virtual environment management |
+| Git | Version control and source code management |
+| GitHub | Source code hosting and project collaboration |
+| Command Prompt (CMD) | Running commands and managing the development environment |
+
+### 2. Backend Frameworks & Libraries
+
+| Technology | Purpose |
+|---|---|
+| LangGraph | Multi-agent workflow orchestration, shared state management and parallel execution |
+| LangChain | Integration with language models and external tools |
+| FastMCP | Development of custom MCP servers |
+| MCP Python SDK | Communication between MCP clients and servers |
+| FastAPI | Building REST API endpoints and handling trip-generation requests |
+| Pydantic | Input validation and structured data modelling |
+| Uvicorn | ASGI server for running the FastAPI application |
+| langchain-google-genai | Integration of Google Gemini with LangChain |
+| tavily-python | Python integration with the Tavily Search API |
+| python-dotenv | Loading environment variables and API credentials from `.env` |
+
+### 3. AI Models & External Services
+
+| Technology | Purpose |
+|---|---|
+| Google Gemini API | LLM-powered research summarization, itinerary generation and final travel plan generation |
+| Gemini 3.5 Flash Lite | Language model configured for AI-powered tasks |
+| Tavily Search API | Web research for hotels, tourist attractions and local transportation |
+
+### 4. Protocols & Data Formats
+
+| Technology | Purpose |
+|---|---|
+| Model Context Protocol (MCP) | Standardized communication between Python agents and external tool servers |
+| REST API | Exposing the travel-planning workflow through HTTP endpoints |
+| HTTP | Communication between API clients and the backend |
+| JSON | Structured data exchange and itinerary generation |
+| ASGI | Asynchronous server interface used by FastAPI and Uvicorn |
+
+### 5. Testing & Documentation Tools
+
+| Technology | Purpose |
+|---|---|
+| pytest | Testing Python modules and application functionality |
+| Swagger UI / OpenAPI | Interactive API documentation and endpoint testing through FastAPI |
+| Mermaid | Creating architecture diagrams and workflow visualizations in the README |
+| Markdown | Project documentation |
+
+### 6. Configuration & Dependency Management
+
+| Technology | Purpose |
+|---|---|
+| `.env` | Securely storing API keys and environment-specific configuration |
+| `.gitignore` | Excluding sensitive files and unnecessary files from version control |
+| `pyproject.toml` | Managing Python project configuration and dependencies |
+| `uv.lock` | Maintaining reproducible dependency versions |
+| `.venv` | Isolated Python virtual environment for project dependencies |
+
+---
+
+### Core Technology Stack
+
+The primary technologies powering Sihayat-AI are:
+
+- **Language:** Python
+- **Agent Orchestration:** LangGraph
+- **LLM Framework:** LangChain
+- **Agent Communication:** Model Context Protocol (MCP)
+- **MCP Server Development:** FastMCP
+- **LLM:** Google Gemini 3.5 Flash Lite
+- **Web Research:** Tavily Search API
+- **Backend API:** FastAPI
+- **Data Validation:** Pydantic
+- **ASGI Server:** Uvicorn
+- **Package Management:** uv
+- **Version Control:** Git and GitHub
+
+### Development Notes
+
+- The Railway MCP server currently uses predefined mock train records rather than a live railway API.
+- Tavily is used to retrieve web-based information; hotel prices and availability are not guaranteed.
+- Budget calculations are performed using deterministic Python logic rather than relying on LLM-generated arithmetic.
+- API credentials are stored in environment variables and should never be committed to the public GitHub repository.
