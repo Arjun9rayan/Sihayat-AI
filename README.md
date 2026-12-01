@@ -3,6 +3,13 @@
 **An AI-powered multi-agent travel planner built with LangGraph, MCP,
 Google Gemini, Tavily, FastAPI, and React.**
 
+<img width="1877" height="1068" alt="image" src="https://github.com/user-attachments/assets/50a00816-18dc-4a97-90dd-4cf8a4182397" />
+<img width="1906" height="830" alt="image" src="https://github.com/user-attachments/assets/777c8ed8-067d-42f8-b619-0d342520e829" />
+<img width="1905" height="923" alt="image" src="https://github.com/user-attachments/assets/7218b7a6-8637-424b-a6db-2d4a1c4850bc" />
+
+
+
+
 Sihayat-AI turns a user's travel preferences into a structured trip
 plan. The user enters an origin, destination, dates, number of
 travellers, budget, travel class, hotel category, and interests.
